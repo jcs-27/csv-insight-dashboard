@@ -1,0 +1,21 @@
+date,region,product,units_sold,revenue,customer_rating
+2026-01-05,North,Widget A,34,680.00,4.2
+2026-01-05,South,Widget B,21,525.00,3.8
+2026-01-06,East,Widget A,45,900.00,4.5
+2026-01-06,West,Widget C,12,360.00,4.0
+2026-01-07,North,Widget B,29,725.00,3.9
+2026-01-07,South,Widget A,38,760.00,4.4
+2026-01-08,East,Widget C,15,450.00,3.5
+2026-01-08,West,Widget A,50,1000.00,4.7
+2026-01-09,North,Widget C,18,540.00,4.1
+2026-01-09,South,Widget B,25,625.00,3.6
+2026-01-10,East,Widget A,41,820.00,4.3
+2026-01-10,West,Widget B,19,475.00,3.7
+2026-01-11,North,Widget A,33,660.00,4.0
+2026-01-11,South,Widget C,22,660.00,4.2
+2026-01-12,East,Widget B,27,675.00,3.9
+2026-01-12,West,Widget A,48,960.00,4.6
+2026-01-13,North,Widget C,16,480.00,
+2026-01-13,South,Widget A,36,720.00,4.3
+2026-01-14,East,Widget C,20,600.00,4.0
+2026-01-14,West,Widget B,23,575.00,3.8

@@ -1,0 +1,18 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Generated reports (keep the folder, ignore the output)
+output/*.html
+!output/.gitkeep
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
